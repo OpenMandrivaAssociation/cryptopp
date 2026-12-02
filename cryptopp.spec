@@ -9,10 +9,10 @@
 Summary:	Public domain C++ class library of cryptographic schemes
 Name:		cryptopp
 Version:	8.9.0
-Release:	1
+Release:	2
 License:	Public Domain
 Group:		System/Libraries
-Url:		https://www.cryptopp.com/
+Url:		https://cryptopp-modern.com/
 Source0:	http://www.cryptopp.com/%{name}%{fver}.zip
 Source1:	cryptopp.pc
 BuildRequires:	make
